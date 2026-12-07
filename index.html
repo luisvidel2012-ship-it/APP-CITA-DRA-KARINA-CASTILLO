@@ -488,7 +488,7 @@ footer small{display:block;margin-top:1.4rem;opacity:.75;line-height:1.5}
    whatsapp: número con código de país, solo dígitos (ej. "56912345678").
    email:    correo de la consulta (opcional; respaldo si no hay WhatsApp).
    Si ambos están vacíos, el formulario deja el mensaje listo para copiar. */
-const CONFIG={whatsapp:"",email:"",instagram:""};
+const CONFIG={whatsapp:"56958018699",email:"",instagram:""};
 /* ======================================= */
 
 const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
@@ -501,7 +501,7 @@ $('#yr').textContent=new Date().getFullYear();
  if(CONFIG.instagram)p.push(`<a href="https://instagram.com/${CONFIG.instagram.replace('@','')}">@${CONFIG.instagram.replace('@','')}</a>`);
  if(p.length)$('#fContact').innerHTML=p.join('<br>');
 })();
-if(!CONFIG.whatsapp){$('#sendTxt').textContent=CONFIG.email?'Enviar por correo':'Preparar mi mensaje';$('.fine').textContent=CONFIG.email?'Se abrirá tu correo con el mensaje listo para enviar.':'Te dejamos el mensaje listo para copiar y enviar.'}
+if(!CONFIG.whatsapp){$('#sendTxt').textContent=CONFIG.email?'Enviar por correo':'Preparar mi mensaje';$('.fine').textContent=CONFIG.email?'Se abrirá WhatsApp con tu mensaje listo para enviar.':'Te dejamos el mensaje listo para copiar y enviar.'}
 
 // Animación de entrada
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
