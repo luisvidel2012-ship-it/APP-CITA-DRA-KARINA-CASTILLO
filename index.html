@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#fce4ec">
 <meta property="og:title" content="Dra. Karina Castillo · Ginecología y Medicina Reproductiva">
 <meta property="og:description" content="Ginecología integral, endometriosis, fertilidad y Cirugía Mínimamente Invasiva en Antofagasta.">
-<meta property="og:image" content="assets/img/icono-app-512.png">
+<meta property="og:image" content="assets/img/dra-karina-castillo.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/icono-app-512.png">
@@ -90,6 +90,13 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(252,228,236,.82);bac
 .hero .wrap>*{position:relative;z-index:1}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-card{order:2}}
 
+.hero-photo{position:relative;border-radius:var(--r-card);overflow:hidden;box-shadow:0 18px 44px rgba(122,28,84,.28);background:var(--f1);max-width:440px;justify-self:end;width:100%}
+.hero-photo img{width:100%;aspect-ratio:419/620;object-fit:cover;object-position:top;display:block}
+.hero-photo .cap{position:absolute;left:0;right:0;bottom:0;padding:3.2rem 1.5rem 1.4rem;background:linear-gradient(0deg,rgba(56,16,72,.92) 0%,rgba(110,30,90,.7) 55%,rgba(110,30,90,0) 100%);color:#fff}
+.hero-photo blockquote{font:400 1.45rem/1.25 var(--serif);margin-bottom:.8rem}
+.hero-photo .who{font-weight:800;font-size:.88rem}.hero-photo .who span{display:block;font-weight:400;opacity:.9}
+@media(max-width:900px){.hero-photo{justify-self:center;order:2}}
+.portrait .foto{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 12%;margin:0 auto 1.2rem;border:4px solid #fff;box-shadow:0 8px 24px rgba(122,28,84,.2)}
 /* Confianza */
 .trust{padding:0}
 .trust ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--borde);border-radius:var(--r-card);overflow:hidden;box-shadow:var(--sombra)}
@@ -270,11 +277,12 @@ footer small{display:block;margin-top:1.4rem;opacity:.75;line-height:1.5}
         <span class="chip">Cirugía Mínimamente Invasiva</span>
       </div>
     </div>
-    <aside class="hero-card rv" aria-label="Filosofía de atención">
-      <img class="mono" src="assets/img/monograma-kc-transparente.png" alt="">
-      <blockquote>Tu dolor merece ser escuchado y entendido.</blockquote>
-      <p>Muchos síntomas ginecológicos se normalizan durante años. Aquí se evalúan con tiempo, con evidencia y sin juicios.</p>
-      <div class="who">Dra. Karina Castillo<span>Ginecología y Medicina Reproductiva</span></div>
+    <aside class="hero-photo rv" aria-label="Dra. Karina Castillo">
+      <img src="assets/img/dra-karina-castillo.jpg" alt="La Dra. Karina Castillo sonriendo, con bata blanca y blusa rosada" width="419" height="1020" fetchpriority="high">
+      <div class="cap">
+        <blockquote>Tu dolor merece ser escuchado y entendido.</blockquote>
+        <div class="who">Dra. Karina Castillo<span>Ginecología y Medicina Reproductiva</span></div>
+      </div>
     </aside>
   </div>
 </section>
@@ -352,7 +360,7 @@ footer small{display:block;margin-top:1.4rem;opacity:.75;line-height:1.5}
 <section class="about" id="doctora">
   <div class="wrap">
     <aside class="portrait rv">
-      <img class="mono" src="assets/img/monograma-kc-transparente.png" alt="Monograma KC">
+      <img class="foto" src="assets/img/dra-karina-castillo.jpg" alt="Dra. Karina Castillo" loading="lazy">
       <h3>Dra. Karina Castillo</h3>
       <p>Médico cirujano<br>Ginecología y Medicina Reproductiva</p>
       <div class="reg"><b>Registro Superintendencia de Salud</b><br>N° 412503<br><b>Certificación CONACEM</b><br>Vigente hasta el 21/06/2028<br>Atiende en Antofagasta</div>
