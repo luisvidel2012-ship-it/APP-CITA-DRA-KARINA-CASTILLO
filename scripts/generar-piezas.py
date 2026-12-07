@@ -64,11 +64,11 @@ def insta(W, H, nombre, story):
     top = 150 if story else 70
     lh = pegar_logo(c, 560, (W-560)//2, top)
     y = top + lh + (70 if story else 40)
-    for t, col in (("Tu dolor", CIR), ("merece ser", ROSA), ("entendido.", ROSA)):
-        centrado(d, y, t, serif(118 if story else 100), col, W); y += 128 if story else 108
+    for t, col in (("Cuidarte", CIR), ("empieza por ser", ROSA), ("escuchada.", ROSA)):
+        centrado(d, y, t, serif(112 if story else 94), col, W); y += 128 if story else 108
     y += 20
-    for t in ("No normalices el dolor.", "Pide tu evaluación ginecológica."):
-        centrado(d, y, t, sans(40, 700), CIR, W); y += 54
+    for t in ("Sin prisa y sin juicios.", "Una consulta ginecológica cercana, pensada para ti."):
+        centrado(d, y, t, sans(38 if t.startswith("Sin") else 33, 800 if t.startswith("Sin") else 700), CIR, W); y += 52
     y += 26
     q = 420 if story else 380; pad = 34
     tarjeta_qr(c, (W-q-2*pad)//2, y, q, pad); y += q + 2*pad + 28
