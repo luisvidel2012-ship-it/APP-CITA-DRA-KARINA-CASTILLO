@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dra. Karina Castillo · Ginecología y Medicina Reproductiva · Antofagasta</title>
+<meta name="description" content="Ginecología, endometriosis, fertilidad y cirugía mínimamente invasiva en Antofagasta. Dra. Karina Castillo, fellow FMAS y máster en Medicina Reproductiva Humana.">
+<meta name="theme-color" content="#fce4ec">
+<meta property="og:title" content="Dra. Karina Castillo · Ginecología y Medicina Reproductiva">
+<meta property="og:description" content="Ginecología integral, endometriosis, fertilidad y cirugía mínimamente invasiva en Antofagasta.">
+<meta property="og:image" content="assets/img/icono-app-512.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/icono-app-512.png">
+<link rel="preload" href="assets/fonts/dm-serif-display-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* ===== Tokens de marca (marca/tokens/tokens.css) ===== */
+@font-face{font-family:"DM Serif Display";src:url(assets/fonts/dm-serif-display-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(assets/fonts/nunito-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(assets/fonts/nunito-sans-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url(assets/fonts/nunito-sans-800.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{
+  --ciruela:#381048;--texto:#401048;--rosa:#d23c72;--rosa-prof:#ae2a60;--vino:#980848;
+  --petroleo:#103848;--salvia:#78a8a0;--rosa-logo:#de5a8e;--lavanda:#a05b97;
+  --f1:#fce4ec;--f2:#facedf;--borde:#f2cfdf;--suave:#6e4a6c;--blanco:#fff;
+  --g-boton:linear-gradient(105deg,#5a1c5c 0%,#7e2363 38%,#c43a74 76%,#e2508a 100%);
+  --g-fondo:linear-gradient(180deg,#fce4ec 0%,#fbd9e6 55%,#facedf 100%);
+  --g-frase:linear-gradient(175deg,#d23c72 0%,#c63c6c 45%,#ae2a60 100%);
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --sans:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r-card:22px;--r-panel:16px;--r-campo:14px;
+  --sombra:0 8px 28px rgba(122,28,84,.08);--sombra-b:0 10px 24px rgba(122,28,84,.28);
+  --foco:0 0 0 4px rgba(210,60,114,.25);
+  --max:1120px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 17px/1.65 var(--sans);color:var(--texto);background:var(--g-fondo);background-attachment:fixed;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:var(--vino)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ciruela);line-height:1.12}
+h1{font-size:clamp(2.5rem,6.2vw,4.4rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+h3{font-size:1.4rem}
+em{font-style:normal;color:var(--rosa)}
+.wrap{width:min(var(--max),100% - 2.4rem);margin-inline:auto}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
+.eyebrow{font:800 .78rem/1.6 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--rosa-prof);display:inline-block;margin-bottom:1rem}
+.lead{font-size:1.15rem;color:var(--suave);max-width:60ch}
+.center{text-align:center}.center .lead{margin-inline:auto}
+:focus-visible{outline:none;box-shadow:var(--foco);border-radius:10px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:.6rem 1rem;border-radius:10px;z-index:100}.skip:focus{left:8px}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font:800 1rem/1 var(--sans);padding:1.05rem 1.7rem;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn-p{background:var(--g-boton);color:#fff;box-shadow:var(--sombra-b)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(122,28,84,.34)}
+.btn-s{background:rgba(255,255,255,.7);color:var(--ciruela);border:1.5px solid var(--borde)}
+.btn-s:hover{background:#fff;border-color:var(--rosa)}
+.btn svg{width:20px;height:20px}
+
+/* Nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(252,228,236,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--borde)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
+.nav img{height:44px;width:auto}
+.nav nav{display:flex;gap:1.7rem}
+.nav nav a{font-weight:700;font-size:.95rem;color:var(--ciruela);text-decoration:none}
+.nav nav a:hover{color:var(--rosa)}
+.nav .btn{padding:.8rem 1.3rem;font-size:.92rem}
+@media(max-width:860px){.nav nav{display:none}}
+
+/* Hero */
+.hero{padding-top:clamp(2.5rem,6vw,4.5rem);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero h1 em{display:block}
+.hero .lead{margin:1.4rem 0 2rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}
+.chip{font-weight:700;font-size:.85rem;padding:.5rem .95rem;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid var(--borde);color:var(--ciruela)}
+.hero-card{position:relative;background:var(--g-frase);color:#fff;border-radius:var(--r-card);padding:2.4rem 2rem 2.2rem;box-shadow:0 18px 44px rgba(122,28,84,.28)}
+.hero-card .mono{width:64px;margin-bottom:1.2rem;filter:brightness(0) invert(1);opacity:.95}
+.hero-card blockquote{font:400 1.7rem/1.25 var(--serif);margin-bottom:1.4rem}
+.hero-card p{opacity:.92;font-size:.98rem}
+.hero-card .who{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.3);font-weight:800;font-size:.9rem;letter-spacing:.02em}
+.hero-card .who span{display:block;font-weight:400;opacity:.85}
+.leaf{position:absolute;pointer-events:none;opacity:.55;z-index:0}
+.leaf.l1{width:150px;right:-30px;top:-40px;transform:rotate(18deg)}
+.leaf.l2{width:120px;left:-40px;bottom:-60px;transform:rotate(-155deg)}
+.hero .wrap>*{position:relative;z-index:1}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-card{order:2}}
+
+/* Confianza */
+.trust{padding:0}
+.trust ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--borde);border-radius:var(--r-card);overflow:hidden;box-shadow:var(--sombra)}
+.trust li{background:#fff;padding:1.5rem 1.2rem;text-align:center}
+.trust b{display:block;font:400 1.55rem/1.15 var(--serif);color:var(--rosa-prof);margin-bottom:.3rem}
+.trust span{font-size:.88rem;color:var(--suave);line-height:1.4;display:block}
+@media(max-width:800px){.trust ul{grid-template-columns:repeat(2,1fr)}}
+
+/* Áreas */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.card{background:#fff;border:1px solid var(--borde);border-radius:var(--r-card);padding:2rem 1.7rem;box-shadow:var(--sombra);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(122,28,84,.13)}
+.card .ic{width:52px;height:52px;border-radius:16px;background:var(--f1);display:grid;place-items:center;margin-bottom:1.2rem;color:var(--rosa)}
+.card .ic svg{width:26px;height:26px}
+.card h3{margin-bottom:.6rem}
+.card p{color:var(--suave);font-size:.98rem}
+.card.dest{background:var(--g-frase);border:0;color:#fff;grid-column:span 1}
+.card.dest h3,.card.dest p{color:#fff}.card.dest p{opacity:.92}
+.card.dest .ic{background:rgba(255,255,255,.18);color:#fff}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+
+/* Fertilidad */
+.fert{background:linear-gradient(160deg,#381048 0%,#5a1c5c 55%,#7e2363 100%);color:#f7e6f0;overflow:hidden}
+.fert h2{color:#fff}.fert em{color:#f4a6c6}
+.fert .eyebrow{color:#f4a6c6}
+.fert .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.fert .lead{color:#ecd3e3}
+.fert ul{list-style:none;padding:0;display:grid;gap:.9rem;margin:1.8rem 0 2rem}
+.fert li{display:flex;gap:.8rem;align-items:flex-start}
+.fert li svg{flex:none;width:22px;height:22px;margin-top:3px;color:#f4a6c6}
+.fert .panel{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--r-card);padding:2.2rem 2rem}
+.fert .panel h3{color:#fff;margin-bottom:1.3rem}
+.fert ol{list-style:none;padding:0;counter-reset:s;display:grid;gap:1.1rem}
+.fert ol li{counter-increment:s;display:block;position:relative;padding-left:3rem}
+.fert ol li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--rosa);color:#fff;font:400 1.15rem/36px var(--serif);text-align:center}
+.fert ol b{display:block;color:#fff}
+.fert .leaf{opacity:.18;width:260px;right:-40px;bottom:-60px;transform:rotate(-20deg)}
+.fert .btn-p{background:var(--rosa)}
+@media(max-width:900px){.fert .wrap{grid-template-columns:1fr}}
+
+/* Consulta */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem;counter-reset:p}
+.step{counter-increment:p;background:rgba(255,255,255,.7);border:1px solid var(--borde);border-radius:var(--r-card);padding:2rem 1.7rem;position:relative}
+.step::before{content:"0" counter(p);font:400 3rem/1 var(--serif);color:var(--rosa-logo);display:block;margin-bottom:.8rem;opacity:.85}
+.step p{color:var(--suave);font-size:.98rem;margin-top:.5rem}
+@media(max-width:800px){.steps{grid-template-columns:1fr}}
+
+/* Sobre */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:start}
+.portrait{background:#fff;border:1px solid var(--borde);border-radius:var(--r-card);box-shadow:var(--sombra);padding:2.4rem 2rem;text-align:center;position:sticky;top:96px}
+.portrait .mono{width:96px;margin:0 auto 1.2rem}
+.portrait h3{font-size:1.7rem}
+.portrait p{color:var(--suave);font-size:.95rem;margin-top:.4rem}
+.portrait .reg{margin-top:1.3rem;padding-top:1.2rem;border-top:1px solid var(--borde);font-size:.85rem;color:var(--suave)}
+.about h2{margin-bottom:1.2rem}
+.timeline{list-style:none;padding:0;margin-top:2rem;border-left:2px solid var(--borde);display:grid;gap:1.4rem}
+.timeline li{position:relative;padding-left:1.6rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--rosa);box-shadow:0 0 0 4px var(--f1)}
+.timeline b{display:block;color:var(--ciruela);font-size:1.02rem}
+.timeline small{color:var(--rosa-prof);font-weight:800;letter-spacing:.06em;font-size:.75rem;text-transform:uppercase}
+.timeline span{display:block;color:var(--suave);font-size:.95rem}
+@media(max-width:900px){.about .wrap{grid-template-columns:1fr}.portrait{position:static}}
+
+/* Sedes */
+.sedes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.sede{background:#fff;border:1px solid var(--borde);border-radius:var(--r-card);padding:1.8rem;box-shadow:var(--sombra)}
+.sede svg{width:26px;height:26px;color:var(--rosa);margin-bottom:.8rem}
+.sede h3{font-size:1.3rem;margin-bottom:.3rem}
+.sede p{color:var(--suave);font-size:.95rem}
+.nota{margin-top:1.4rem;font-size:.88rem;color:var(--suave)}
+@media(max-width:800px){.sedes{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:780px;margin:3rem auto 0;display:grid;gap:.8rem}
+details{background:#fff;border:1px solid var(--borde);border-radius:var(--r-panel);padding:0 1.4rem;box-shadow:var(--sombra)}
+summary{cursor:pointer;list-style:none;padding:1.25rem 2rem 1.25rem 0;font-weight:800;color:var(--ciruela);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font:400 1.8rem/1 var(--serif);color:var(--rosa);transition:transform .2s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{padding:0 0 1.3rem;color:var(--suave)}
+
+/* Agenda */
+.book .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start}
+.book .info ul{list-style:none;padding:0;margin-top:1.6rem;display:grid;gap:.9rem}
+.book .info li{display:flex;gap:.8rem;color:var(--suave)}
+.book .info svg{flex:none;width:22px;height:22px;color:var(--rosa);margin-top:3px}
+form{background:#fff;border:1px solid var(--borde);border-radius:var(--r-card);box-shadow:0 14px 38px rgba(122,28,84,.12);padding:2.2rem 2rem;display:grid;gap:1.1rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{font-weight:800;font-size:.88rem;color:var(--ciruela);display:grid;gap:.4rem}
+input,select,textarea{font:400 1rem var(--sans);color:var(--texto);padding:.9rem 1rem;border:1.5px solid var(--borde);border-radius:var(--r-campo);background:#fffafc;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rosa);box-shadow:var(--foco)}
+textarea{min-height:92px;resize:vertical}
+.err{color:var(--vino);font-size:.82rem;font-weight:700;min-height:0}
+.consent{display:flex;gap:.7rem;align-items:flex-start;font-weight:400;font-size:.84rem;color:var(--suave)}
+.consent input{width:auto;margin-top:4px;accent-color:var(--rosa)}
+.fine{font-size:.8rem;color:var(--suave)}
+.result{display:none;background:var(--f1);border-radius:var(--r-panel);padding:1.2rem 1.3rem;font-size:.95rem}
+.result.on{display:block}
+.result textarea{margin-top:.7rem;min-height:110px;background:#fff}
+@media(max-width:900px){.book .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+
+/* Urgencia + footer */
+.urg{background:#fff;border:1px solid var(--borde);border-left:5px solid var(--rosa);border-radius:var(--r-panel);padding:1.2rem 1.5rem;margin-top:2rem;font-size:.95rem;color:var(--suave)}
+footer{background:var(--ciruela);color:#d9bfd0;padding:3rem 0 6rem;font-size:.9rem}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem}
+footer img{height:46px;filter:brightness(0) invert(1);opacity:.92;margin-bottom:1rem}
+footer a{color:#f4a6c6}
+footer small{display:block;margin-top:1.4rem;opacity:.75;line-height:1.5}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+
+/* CTA móvil fija */
+.sticky{position:fixed;inset:auto 0 0 0;z-index:60;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));background:rgba(252,228,236,.92);backdrop-filter:blur(12px);border-top:1px solid var(--borde);display:none;transform:translateY(110%);transition:transform .3s}
+.sticky.on{transform:none}
+.sticky .btn{width:100%}
+@media(max-width:700px){.sticky{display:block}}
+
+/* Animación de entrada */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media print{header.nav,.sticky,.leaf{display:none}body{background:#fff}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Physician","name":"Dra. Karina Castillo","medicalSpecialty":"Gynecologic","description":"Ginecología, endometriosis, fertilidad y cirugía mínimamente invasiva.","address":{"@type":"PostalAddress","addressLocality":"Antofagasta","addressCountry":"CL"},"areaServed":"Antofagasta"}
+</script>
+</head>
+<body>
+<a class="skip" href="#agenda">Ir a pedir hora</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.900 1.200 2.200 1.300.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.500 2.700 2.700L16 9.500"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.200 7-12a7 7 0 1 0-14 0c0 5.800 7 12 7 12Z"/><circle cx="12" cy="10" r="2.600"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6.500V12l3.500 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.500 6v5.500c0 4.500 3.100 8.200 7.500 9.500 4.400-1.300 7.500-5 7.500-9.500V6L12 3Z"/><path d="m9 12 2.200 2.200L15.500 10"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Dra. Karina Castillo, Ginecología"><img src="assets/img/logo-kc-transparente.png" alt="Dra. Karina Castillo · Ginecología" width="178" height="44"></a>
+    <nav aria-label="Principal">
+      <a href="#areas">Qué trato</a>
+      <a href="#fertilidad">Fertilidad</a>
+      <a href="#consulta">La consulta</a>
+      <a href="#doctora">La doctora</a>
+      <a href="#sedes">Dónde</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-p" href="#agenda">Pedir hora</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <img class="leaf l1" src="assets/img/hojas-lavanda.svg" alt="">
+  <img class="leaf l2" src="assets/img/hojas-lavanda.svg" alt="">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Ginecología · Medicina reproductiva · Antofagasta</span>
+      <h1>Tu salud ginecológica, <em>escuchada con atención</em></h1>
+      <p class="lead">Ginecología integral, endometriosis, fertilidad y cirugía mínimamente invasiva. Una atención cercana, con explicaciones claras y un plan pensado para ti.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#agenda"><svg><use href="#i-wa"/></svg>Pedir mi hora</a>
+        <a class="btn btn-s" href="#areas">Ver qué puedo tratar</a>
+      </div>
+      <div class="chips" aria-label="Respaldo">
+        <span class="chip">Fellow FMAS · Florida, EE. UU.</span>
+        <span class="chip">Máster en Medicina Reproductiva</span>
+        <span class="chip">Cirugía mínimamente invasiva</span>
+      </div>
+    </div>
+    <aside class="hero-card rv" aria-label="Filosofía de atención">
+      <img class="mono" src="assets/img/monograma-kc-transparente.png" alt="">
+      <blockquote>Tu dolor merece ser escuchado y entendido.</blockquote>
+      <p>Muchos síntomas ginecológicos se normalizan durante años. Aquí se evalúan con tiempo, con evidencia y sin juicios.</p>
+      <div class="who">Dra. Karina Castillo<span>Ginecología y Medicina Reproductiva</span></div>
+    </aside>
+  </div>
+</section>
+
+<section class="trust" aria-label="Formación destacada">
+  <div class="wrap">
+    <ul>
+      <li><b>FMAS</b><span>Fellowship en Cirugía de Mínimo Acceso, AdventHealth Nicholson Center (2024)</span></li>
+      <li><b>Máster</b><span>Medicina Reproductiva Humana, Universitat Autònoma de Barcelona</span></li>
+      <li><b>Ecografía</b><span>Diplomada en ecografía ginecológica avanzada, Universidad de Concepción</span></li>
+      <li><b>Desde 2011</b><span>Ejerciendo medicina, con experiencia clínica y quirúrgica en hospitales y clínicas de Chile</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Qué trato</span>
+      <h2>Ginecología con <em>mirada completa</em></h2>
+      <p class="lead">Desde el control preventivo hasta los casos que requieren cirugía, con la técnica menos invasiva posible.</p>
+    </div>
+    <div class="grid">
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.500-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 11c0 5.500-7 10-7 10Z"/></svg></div><h3>Control ginecológico</h3><p>Chequeo preventivo, ecografía, evaluación de ciclos y orientación en anticoncepción, con tiempo para tus preguntas.</p></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Endometriosis y dolor pélvico</h3><p>Dolor menstrual intenso, dolor en las relaciones o dolor pélvico persistente: estudio ordenado y plan de tratamiento, médico o quirúrgico.</p></article>
+      <article class="card dest rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3c3 3 5 5.500 5 9a5 5 0 0 1-10 0c0-3.500 2-6 5-9Z"/></svg></div><h3>Fertilidad y medicina reproductiva</h3><p>Evaluación de la fertilidad, ovulación y salud hormonal, con un plan personalizado. <a href="#fertilidad" style="color:#fff">Conoce más →</a></p></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20 20 4M14 4h6v6M4 14v6h6"/></svg></div><h3>Cirugía mínimamente invasiva</h3><p>Laparoscopia e histeroscopia para miomas, quistes, pólipos y endometriosis, con menos dolor y recuperación más rápida.</p></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div><h3>Ecografía ginecológica</h3><p>Evaluación del útero, ovarios y endometrio en consulta, para orientar el diagnóstico en el momento.</p></article>
+      <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M5 8c3 0 5 2 7 4M19 8c-3 0-5 2-7 4"/></svg></div><h3>Salud hormonal</h3><p>Ciclos irregulares, síndrome de ovario poliquístico, alteraciones menstruales y endocrinología ginecológica.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="fert" id="fertilidad">
+  <img class="leaf" src="assets/img/hojas-lavanda.svg" alt="">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Fertilidad · Medicina reproductiva</span>
+      <h2>Buscar un embarazo <em>con información clara</em></h2>
+      <p class="lead">Si llevas tiempo intentándolo, quieres entender tu ciclo o estás pensando en tu futuro reproductivo, una evaluación ordenada te da respuestas y un camino concreto.</p>
+      <ul>
+        <li><svg><use href="#i-check"/></svg><span>Evaluación de ovulación, reserva y salud hormonal.</span></li>
+        <li><svg><use href="#i-check"/></svg><span>Estudio del útero y las trompas, y de factores como miomas, pólipos o endometriosis.</span></li>
+        <li><svg><use href="#i-check"/></svg><span>Corrección quirúrgica mínimamente invasiva cuando está indicada.</span></li>
+        <li><svg><use href="#i-check"/></svg><span>Orientación y coordinación con otros especialistas cuando tu caso lo requiere.</span></li>
+      </ul>
+      <a class="btn btn-p" href="#agenda" data-motivo="Fertilidad / medicina reproductiva">Agendar evaluación de fertilidad</a>
+    </div>
+    <div class="panel rv">
+      <h3>Cómo se ordena el proceso</h3>
+      <ol>
+        <li><b>Conversación y antecedentes</b>Tu historia, tus ciclos y lo que has intentado hasta ahora.</li>
+        <li><b>Exámenes dirigidos</b>Solo lo necesario: ecografía y estudios hormonales según tu caso.</li>
+        <li><b>Plan personalizado</b>Opciones explicadas con sus ventajas y límites, para que decidas con calma.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="consulta">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">La consulta</span>
+      <h2>Una atención <em>sin apuro</em></h2>
+      <p class="lead">Sabemos que hablar de salud íntima puede ser incómodo. Por eso cuidamos cada detalle.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>Te escuchamos</h3><p>Partimos por tu historia y lo que te preocupa. Sin interrupciones ni juicios.</p></div>
+      <div class="step rv"><h3>Evaluamos</h3><p>Examen y ecografía cuando corresponde, siempre explicando qué se hace y por qué.</p></div>
+      <div class="step rv"><h3>Acordamos un plan</h3><p>Un diagnóstico entendible y opciones claras, para decidir juntas con calma.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="doctora">
+  <div class="wrap">
+    <aside class="portrait rv">
+      <img class="mono" src="assets/img/monograma-kc-transparente.png" alt="Monograma KC">
+      <h3>Dra. Karina Castillo</h3>
+      <p>Médico cirujano<br>Ginecología y Medicina Reproductiva</p>
+      <div class="reg">Aprobó EUNACOM y CONACEM<br>Atiende en Antofagasta</div>
+    </aside>
+    <div class="rv">
+      <span class="eyebrow">La doctora</span>
+      <h2>Formación <em>especializada</em>, trato cercano</h2>
+      <p class="lead">Combina la ginecología clínica con entrenamiento internacional en cirugía mínimamente invasiva y medicina reproductiva.</p>
+      <ul class="timeline">
+        <li><small>2026</small><b>Endometriosis profunda con pelvis obliterada</b><span>Emersión quirúrgica, Asociación de Obstetricia y Ginecología del Atlántico, Colombia.</span></li>
+        <li><small>2024</small><b>Fellowship en Minimal Access Surgery (FMAS)</b><span>World Association of Laparoscopic Surgeons, AdventHealth Nicholson Center, Florida, EE. UU.</span></li>
+        <li><small>2023 · 2024</small><b>Laparoscopia avanzada e histeroscopia quirúrgica</b><span>Cursos prácticos de laparoscopia con pig lab e histeroscopia ginecológica, Aula Médica Latam.</span></li>
+        <li><small>2022</small><b>Cirugía ginecológica mínimamente invasiva</b><span>Entrenamiento en Curitiba, Brasil, con la Sociedad Brasileña de Cirugía Mínimamente Invasiva.</span></li>
+        <li><small>2021</small><b>Máster en Medicina Reproductiva Humana</b><span>Universitat Autònoma de Barcelona, España.</span></li>
+        <li><small>2019</small><b>Ecografía ginecológica avanzada y endocrinología ginecológica</b><span>Diplomado en ecografía (Universidad de Concepción) y curso de endocrinología ginecológica (Sociedad Chilena de Obstetricia y Ginecología).</span></li>
+        <li><small>2011 · Cum Laude</small><b>Médico cirujano y especialista</b><span>Universidad Centroccidental «Lisandro Alvarado» y Universidad Central de Venezuela (Obstetricia y Ginecología). Título homologado en Chile.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="sedes">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Dónde atiende</span>
+      <h2>Consulta en <em>Antofagasta</em></h2>
+      <p class="lead">Atiende en tres centros de la ciudad. Al pedir tu hora te confirmamos la sede, el día y el horario.</p>
+    </div>
+    <div class="sedes">
+      <div class="sede rv"><svg><use href="#i-pin"/></svg><h3>Clínica BUPA</h3><p>Antofagasta</p></div>
+      <div class="sede rv"><svg><use href="#i-pin"/></svg><h3>Centro Médico Vilanco</h3><p>Antofagasta</p></div>
+      <div class="sede rv"><svg><use href="#i-pin"/></svg><h3>Diagnosalud</h3><p>Antofagasta</p></div>
+    </div>
+    <p class="nota center">La disponibilidad por sede se confirma al agendar.</p>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap">
+    <div class="center rv">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que más <em>se pregunta</em></h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>¿Cuándo conviene consultar por fertilidad?</summary><p>De forma general, tras 12 meses buscando un embarazo sin éxito, o 6 meses si tienes 35 años o más. Antes, si tienes ciclos muy irregulares, endometriosis, cirugías previas o dolor pélvico. Una evaluación temprana no compromete nada y ordena el camino.</p></details>
+      <details><summary>¿Es normal que la regla duela mucho?</summary><p>Un dolor leve a moderado es frecuente, pero un dolor que te impide estudiar, trabajar o hacer vida normal no debería normalizarse. Puede asociarse a endometriosis u otras causas tratables, y vale la pena estudiarlo.</p></details>
+      <details><summary>¿Qué es la cirugía mínimamente invasiva?</summary><p>Es operar mediante laparoscopia o histeroscopia, con incisiones muy pequeñas o sin cortes externos. En general implica menos dolor, menor tiempo de hospitalización y una recuperación más rápida. Que sea la mejor opción depende de cada caso y se define en la evaluación.</p></details>
+      <details><summary>¿Qué debo llevar a mi primera consulta?</summary><p>Exámenes y ecografías previas, la lista de medicamentos que usas y, si puedes, la fecha de tu última regla y un registro de tus ciclos. Si no tienes nada de esto, no hay problema: se parte desde cero.</p></details>
+      <details><summary>¿Atiende embarazos y partos?</summary><p>No. Su consulta actual se centra en ginecología, endometriosis, fertilidad y cirugía ginecológica.</p></details>
+      <details><summary>¿Cómo cuidan mis datos?</summary><p>Los datos que dejas en el formulario se usan solo para coordinar tu hora. Por favor no incluyas información clínica detallada en el mensaje: eso se conversa en la consulta.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="agenda">
+  <div class="wrap">
+    <div class="info rv">
+      <span class="eyebrow">Pedir hora</span>
+      <h2>Da el <em>primer paso</em></h2>
+      <p class="lead">Cuéntanos qué necesitas y te respondemos para coordinar tu hora.</p>
+      <ul>
+        <li><svg><use href="#i-clock"/></svg><span>Respuesta por WhatsApp en horario de atención.</span></li>
+        <li><svg><use href="#i-shield"/></svg><span>Tus datos se usan solo para coordinar tu hora.</span></li>
+        <li><svg><use href="#i-pin"/></svg><span>Consulta en Antofagasta.</span></li>
+      </ul>
+      <p class="urg"><b>¿Urgencia médica?</b> Si tienes sangrado abundante, dolor intenso y repentino o sospechas una urgencia, no esperes una respuesta de este formulario: acude a un servicio de urgencia o llama al <b>131</b>.</p>
+    </div>
+    <form id="form" class="rv" novalidate>
+      <div class="row2">
+        <label>Nombre<input name="nombre" autocomplete="name" required><span class="err" data-for="nombre"></span></label>
+        <label>Teléfono<input name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+56 9 …" required><span class="err" data-for="tel"></span></label>
+      </div>
+      <label>Motivo de consulta
+        <select name="motivo" required>
+          <option value="">Elige una opción</option>
+          <option>Control ginecológico</option>
+          <option>Endometriosis / dolor pélvico</option>
+          <option>Fertilidad / medicina reproductiva</option>
+          <option>Miomas, quistes o pólipos</option>
+          <option>Ciclos irregulares / salud hormonal</option>
+          <option>Evaluación para cirugía</option>
+          <option>Otro motivo</option>
+        </select><span class="err" data-for="motivo"></span>
+      </label>
+      <div class="row2">
+        <label>Sede preferida
+          <select name="sede"><option>Sin preferencia</option><option>Clínica BUPA</option><option>Centro Médico Vilanco</option><option>Diagnosalud</option></select>
+        </label>
+        <label>Horario preferido
+          <select name="hora"><option>Cualquiera</option><option>Mañana</option><option>Tarde</option></select>
+        </label>
+      </div>
+      <label>Mensaje (opcional)<textarea name="msg" placeholder="Sin información clínica detallada, por favor."></textarea></label>
+      <label class="consent"><input type="checkbox" name="ok" required><span>Acepto que usen mis datos solo para contactarme sobre esta solicitud.</span></label>
+      <span class="err" data-for="ok"></span>
+      <button class="btn btn-p" type="submit" id="send"><svg><use href="#i-wa"/></svg><span id="sendTxt">Enviar por WhatsApp</span></button>
+      <p class="fine">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      <div class="result" id="result" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/img/logo-kc-transparente.png" alt="Dra. Karina Castillo · Ginecología">
+      <p>Ginecología y Medicina Reproductiva<br>Antofagasta, Chile</p>
+      <small>La información de este sitio es de carácter general y no reemplaza una consulta médica. Ante una urgencia, acude a un servicio de urgencia o llama al 131.</small>
+    </div>
+    <div>
+      <p><b>Contacto</b></p>
+      <p id="fContact">Agenda tu hora en el formulario de arriba.</p>
+      <small>© <span id="yr"></span> Dra. Karina Castillo. Todos los derechos reservados.</small>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn btn-p" href="#agenda"><svg><use href="#i-wa"/></svg>Pedir mi hora</a></div>
+
+<script>
+/* ============ CONFIGURACIÓN ============
+   Complete estos datos y la landing queda lista.
+   whatsapp: número con código de país, solo dígitos (ej. "56912345678").
+   email:    correo de la consulta (opcional; respaldo si no hay WhatsApp).
+   Si ambos están vacíos, el formulario deja el mensaje listo para copiar. */
+const CONFIG={whatsapp:"",email:"",instagram:""};
+/* ======================================= */
+
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+$('#yr').textContent=new Date().getFullYear();
+
+// Contacto en el pie
+(()=>{const p=[];
+ if(CONFIG.whatsapp)p.push(`<a href="https://wa.me/${CONFIG.whatsapp}">WhatsApp +${CONFIG.whatsapp}</a>`);
+ if(CONFIG.email)p.push(`<a href="mailto:${CONFIG.email}">${CONFIG.email}</a>`);
+ if(CONFIG.instagram)p.push(`<a href="https://instagram.com/${CONFIG.instagram.replace('@','')}">@${CONFIG.instagram.replace('@','')}</a>`);
+ if(p.length)$('#fContact').innerHTML=p.join('<br>');
+})();
+if(!CONFIG.whatsapp){$('#sendTxt').textContent=CONFIG.email?'Enviar por correo':'Preparar mi mensaje';$('.fine').textContent=CONFIG.email?'Se abrirá tu correo con el mensaje listo para enviar.':'Te dejamos el mensaje listo para copiar y enviar.'}
+
+// Animación de entrada
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+// CTA móvil: aparece tras el hero y se oculta en el formulario
+const st=$('#sticky'),hero=$('.hero'),ag=$('#agenda');
+const vis=new Set();
+new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));st.classList.toggle('on',!vis.has(hero)&&!vis.has(ag))},{threshold:0}).observe(hero);
+new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));st.classList.toggle('on',!vis.has(hero)&&!vis.has(ag))},{threshold:0}).observe(ag);
+
+// CTA con motivo preseleccionado
+$$('[data-motivo]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('[name=motivo]').value=a.dataset.motivo;$('#agenda').scrollIntoView({behavior:'smooth'})}));
+
+// Formulario
+const f=$('#form');
+const msgs={nombre:'Escribe tu nombre.',tel:'Escribe un teléfono válido (mínimo 8 dígitos).',motivo:'Elige un motivo de consulta.',ok:'Necesitamos tu aceptación para contactarte.'};
+function validate(){let ok=true;const d=new FormData(f);
+ const rules={nombre:v=>v.trim().length>=2,tel:v=>v.replace(/\D/g,'').length>=8,motivo:v=>!!v,ok:()=>f.ok.checked};
+ for(const k in rules){const bad=!rules[k](d.get(k)||'');$(`[data-for=${k}]`).textContent=bad?msgs[k]:'';if(bad&&ok){f.elements[k].focus();ok=false}else if(bad)ok=false}
+ return ok}
+f.addEventListener('submit',e=>{e.preventDefault();if(!validate())return;
+ const d=Object.fromEntries(new FormData(f));
+ const txt=`Hola, soy ${d.nombre.trim()}. Quisiera pedir una hora con la Dra. Karina Castillo.\nMotivo: ${d.motivo}\nSede: ${d.sede} · Horario: ${d.hora}\nTeléfono: ${d.tel.trim()}`+(d.msg.trim()?`\nMensaje: ${d.msg.trim()}`:'');
+ const r=$('#result');
+ if(CONFIG.whatsapp){location.href=`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;r.className='result on';r.textContent='Abriendo WhatsApp… si no se abre, vuelve a intentarlo.';return}
+ if(CONFIG.email){location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent('Solicitud de hora')}&body=${encodeURIComponent(txt)}`;r.className='result on';r.textContent='Abriendo tu correo…';return}
+ r.className='result on';r.innerHTML='Mensaje listo. Cópialo y envíalo por el canal de contacto de la consulta:<textarea readonly></textarea>';
+ const ta=$('textarea',r);ta.value=txt;ta.focus();ta.select()});
+</script>
+</body>
+</html>
